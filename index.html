@@ -96,7 +96,7 @@ $('applyForm').addEventListener('submit',e=>{
  if(!file){toast('Спочатку обери відео виступу.');return;}
  if(!file.type.startsWith('video/')){toast('Потрібно обрати відеофайл.');return;}
  const textMsg=`Заявка до TALENT ARENA\nСценічне ім’я: ${f.get('stageName')}\nКатегорія: ${f.get('category')}\nОпис виступу: ${f.get('description')}\nВідео виступу: прикріплю окремим файлом.`;
- const telegramUrl='https://t.me/vlnrGTZIfU?text='+encodeURIComponent(textMsg);
+ const telegramUrl='https://t.me/vlnrGTZIfiU?text='+encodeURIComponent(textMsg);
  const hint=document.querySelector('#applyForm').nextElementSibling;
  const telegramTab=window.open(telegramUrl,'_blank','noopener,noreferrer');
  if(telegramTab){
